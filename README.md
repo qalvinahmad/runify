@@ -8,7 +8,7 @@ Flutter · Android · Galaxy Watch · available on the Samsung Galaxy Store</p>
   <a href="https://galaxystore.samsung.com/detail/com.alvinahmad.runify">Galaxy Store</a>
 </p>
 
-<p align="center"><img src="assets/promo.gif" width="720" alt="Runify promo"></p>
+<p align="center"><img src="promo.gif" width="720" alt="Runify promo"></p>
 
 > 🇮🇩 Aplikasi pelacak lari dan olahraga: rekam rute GPS di peta, bangun kebiasaan dan target, ikuti lomba, dengarkan musik, dan dapatkan saran dari AI coach. Tersedia dalam 25 bahasa.
 
@@ -41,11 +41,14 @@ This repository is a public showcase. The source code is kept in a private repos
 
 ## Screenshots
 
+Current build, guest account with no recorded activity yet.
+
 <p>
-<img src="assets/screenshots/04-home.png" width="200">
-<img src="assets/screenshots/01-workout-types.png" width="200">
-<img src="assets/screenshots/02-map-settings.png" width="200">
-<img src="assets/screenshots/03-races.png" width="200">
+<img src="assets/screenshots/app-login.png" width="180">
+<img src="assets/screenshots/app-home.png" width="180">
+<img src="assets/screenshots/app-stats.png" width="180">
+<img src="assets/screenshots/app-run.png" width="180">
+<img src="assets/screenshots/app-profile.png" width="180">
 </p>
 
 ## Tech stack
