@@ -5,7 +5,7 @@
 Flutter · Android · Galaxy Watch · 25 languages</p>
 
 <p align="center">
-  <a href="https://qalvinahmad.github.io/runify/">Website</a>
+  <a href="https://runify-alvin.vercel.app">Website</a>
 </p>
 
 <p align="center"><img src="promo.gif" width="720" alt="Runify promo"></p>
