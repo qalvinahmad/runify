@@ -64,6 +64,11 @@ Current build, guest account with no recorded activity yet.
 | Monitoring | Firebase Analytics and Crashlytics |
 | Localization | Flutter gen-l10n, 25 locales including RTL |
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source code
 
 The code lives in a private repository. Here is a snapshot of it on GitHub:
