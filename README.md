@@ -2,10 +2,10 @@
 
 <h1 align="center">Runify</h1>
 <p align="center"><b>Running tracker with goals, races, music and an AI coach.</b><br>
-Flutter · Android · Galaxy Watch · available on the Samsung Galaxy Store</p>
+Flutter · Android · Galaxy Watch · 25 languages</p>
 
 <p align="center">
-  <a href="https://galaxystore.samsung.com/detail/com.alvinahmad.runify">Galaxy Store</a>
+  <a href="https://qalvinahmad.github.io/runify/">Website</a>
 </p>
 
 <p align="center"><img src="promo.gif" width="720" alt="Runify promo"></p>

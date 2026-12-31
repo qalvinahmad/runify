@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Runify: every run, on the record</title>
+<meta name="description" content="Runify records runs, walks, rides and hikes on a live map, then shows how your training is really going. For Android and Galaxy Watch.">
+<meta name="theme-color" content="#74F3FB">
+<meta property="og:title" content="Runify: every run, on the record">
+<meta property="og:description" content="Record runs, walks, rides and hikes on a live map. For Android and Galaxy Watch.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.png">
+<link rel="preload" href="font/lexend.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-id="Langsung ke isi">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#main"><img src="favicon.png" width="34" height="34" alt="">Runify</a>
+  <nav aria-label="Page" data-id-label="Halaman">
+    <a href="#after" data-id="Aplikasi">The app</a>
+    <a href="#get" data-id="Ketersediaan">Availability</a>
+    <button id="lang" type="button" lang="id" aria-label="Ganti ke Bahasa Indonesia">ID</button>
+  </nav>
+</header>
+<main id="main">
+  <section class="stadium" id="stadium">
+    <svg id="track" aria-hidden="true"></svg>
+    <div class="infield">
+      <div class="intro">
+        <h1 data-id="Setiap lari tercatat.">Every run, on the record.</h1>
+        <p data-id="Runify merekam lari, jalan, sepeda, dan pendakian Anda di peta langsung, lalu menunjukkan perkembangan latihan Anda.">Runify records your runs, walks, rides and hikes on a live map, then shows how your training is going.</p>
+        <a class="cta" href="#after" data-id="Lihat aplikasinya">See the app</a>
+      </div>
+      <img class="phone" src="img/home.webp" width="780" height="1688" alt="Runify home screen with a Start Workout button, daily goals and recent workouts" data-id-alt="Beranda Runify dengan tombol mulai latihan, target harian, dan latihan terakhir">
+    </div>
+  </section>
+  <section class="pace" aria-labelledby="pace-h">
+    <h2 id="pace-h" data-id="Pilih lajur">Pick a lane</h2>
+    <div class="lanes" id="lanes" role="group" aria-labelledby="pace-h"></div>
+    <p id="lap" aria-live="polite"></p>
+    <button class="hold" id="hold" type="button"></button>
+  </section>
+
+  <section class="after" id="after">
+    <div class="copy">
+      <h2 data-id="Sesudah lari, lihat angkanya">After the run, read the numbers</h2>
+      <p data-id="Jarak, durasi, dan pace tiap latihan tersimpan di riwayat. Tanpa sinyal pun tetap terekam, lalu tersinkron saat Anda online lagi.">Distance, time and pace for each workout stay in your history. No signal is fine: it records offline and syncs when you are back online.</p>
+    </div>
+    <img class="phone" loading="lazy" src="img/history.webp" width="780" height="1688" alt="Workout history with distance, duration and pace for each session" data-id-alt="Riwayat latihan dengan jarak, durasi, dan pace tiap sesi">
+    <img class="phone drop" loading="lazy" src="img/radar.webp" width="780" height="1688" alt="Analytics with a day tracker and a five-point performance chart" data-id-alt="Analitik dengan pelacak hari dan grafik performa lima sisi">
+    <div class="copy low">
+      <h2 data-id="Lima sisi latihan Anda">Five sides of your training</h2>
+      <p data-id="Jarak, durasi, kecepatan, konsistensi, dan frekuensi dalam satu bentuk, jadi terlihat mana yang tertinggal. AI coach memberi saran dari data yang sama.">Distance, duration, speed, consistency and frequency in one shape, so the weak side is easy to spot. The AI coach gives advice from the same data.</p>
+    </div>
+  </section>
+
+  <section class="map">
+    <div class="copy">
+      <h2 data-id="Peta Anda, aturan Anda">Your map, your rules</h2>
+      <p data-id="Pilih gaya jalan, satelit, atau alam. Tentukan siapa yang boleh melihat posisi langsung Anda.">Choose street, satellite or outdoor style. Decide who can see your live position.</p>
+      <p data-id="Zona privasi menyembunyikan rumah dan kantor Anda dari heatmap.">Privacy zones keep your home and office off the heatmap.</p>
+    </div>
+    <div class="crop"><img loading="lazy" src="img/map.webp" width="670" height="1335" alt="Map settings with a live preview and three map styles" data-id-alt="Pengaturan peta dengan pratinjau langsung dan tiga gaya peta"></div>
+  </section>
+
+  <section class="race">
+    <div class="crop tall"><img loading="lazy" src="img/races.webp" width="685" height="1365" alt="A list of upcoming athletics events with dates and places" data-id-alt="Daftar lomba atletik mendatang dengan tanggal dan tempat"></div>
+    <div class="copy">
+      <h2 data-id="Selebihnya di hari lari">The rest of race day</h2>
+      <dl>
+        <dt data-id="Lomba">Races</dt><dd data-id="Cari lomba lari dan atletik yang akan datang, lalu simpan.">Find upcoming running and athletics events and bookmark them.</dd>
+        <dt data-id="Musik">Music</dt><dd data-id="Putar lagu di ponsel atau hubungkan Spotify saat berlari.">Play songs on your phone or connect Spotify while you run.</dd>
+        <dt>Galaxy Watch</dt><dd data-id="Aplikasi pendamping di pergelangan, plus sinkron dengan Health Connect.">A companion on your wrist, plus sync with Health Connect.</dd>
+        <dt data-id="Klub">Clubs</dt><dd data-id="Gabung klub, ikuti feed, dan bandingkan peringkat.">Join a club, follow the feed and compare on the leaderboard.</dd>
+        <dt>Premium</dt><dd data-id="Versi gratis menampilkan iklan. Langganan Premium dibeli lewat Samsung.">The free version shows ads. Premium is a subscription bought through Samsung.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="tongues">
+    <h2 data-id="25 bahasa, dari kiri dan dari kanan">25 languages, left to right and right to left</h2>
+    <ul>
+      <li lang="en">English</li><li lang="id">Indonesia</li><li lang="es">Español</li><li lang="sw">Kiswahili</li><li lang="am">አማርኛ</li><li lang="ar">العربية</li><li lang="zh">中文</li><li lang="ko">한국어</li><li lang="vi">Tiếng Việt</li><li lang="th">ไทย</li><li lang="ms">Melayu</li><li lang="bn">বাংলা</li><li lang="fr">Français</li><li lang="de">Deutsch</li><li lang="pt">Português</li><li lang="ru">Русский</li><li lang="ja">日本語</li><li lang="hi">हिन्दी</li><li lang="it">Italiano</li><li lang="tr">Türkçe</li><li lang="pl">Polski</li><li lang="nl">Nederlands</li><li lang="uk">Українська</li><li lang="sv">Svenska</li><li lang="fa">فارسی</li>
+    </ul>
+    <p data-id="12 bahasa pertama gratis, sisanya termasuk Premium.">The first 12 are free, the rest come with Premium.</p>
+  </section>
+
+  <section class="get" id="get">
+    <h2 data-id="Unduhan sedang ditutup.">Downloads are paused.</h2>
+    <div>
+      <a class="cta" href="https://www.qalvin.dev/contact" data-id="Hubungi pengembang">Contact the developer</a>
+      <p data-id="Runify dibuat untuk ponsel dan jam Samsung Galaxy, tetapi saat ini belum bisa diunduh. Halamannya di Galaxy Store nonaktif sampai aplikasi ini punya sertifikasi yang diwajibkan di Indonesia.">Runify is built for Samsung Galaxy phones and watches, but you can’t download it right now. Its Galaxy Store page is offline until the app has the certification Indonesia requires.</p>
+      <p><a href="https://github.com/qalvinahmad/runify" data-id="Lihat video dan layar lainnya di GitHub">See the video and more screens on GitHub</a></p>
+    </div>
+  </section>
+</main>
+<footer><span>Runify</span><span data-id="Dibuat oleh Alvin Ahmad. Layar aplikasi memakai data contoh.">Made by Alvin Ahmad. App screens use sample data.</span></footer>
+<script src="app.js"></script>
+</body>
+</html>
